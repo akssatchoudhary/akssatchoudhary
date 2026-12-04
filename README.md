@@ -50,3 +50,5 @@ My headline focus is **Cybersecurity**, specifically around **threat intelligenc
 ## Connect
 
 * **LinkedIn:** [linkedin.com/in/akssatchoudhary](https://www.linkedin.com/in/akssatchoudhary/)
+* **Instagram:** [instagram.com/aksssatchoudhary](https://www.instagram.com/aksssatchoudhary/)
+* **Portfolio** [akssat29.wixsite.com/my-site](https://akssat29.wixsite.com/my-site)
