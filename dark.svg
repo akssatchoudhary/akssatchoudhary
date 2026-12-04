@@ -1,147 +1,246 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
-  width="1180" height="610" viewBox="0 0 1180 610" role="img"
-  aria-labelledby="title desc">
-  <title id="title">Akssat Choudhary — Computer Science Student</title>
-  <desc id="desc">A premium terminal-inspired profile banner for Akssat Choudhary, a Computer Science student at Lovely Professional University, focused on Python learning, practical projects, and creative work.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="610" viewBox="0 0 1180 610" role="img" aria-label="Akssat Choudhary GitHub profile banner — Cybersecurity Specialist focused on threat intelligence, risk mitigation, and network defense; B.Tech CSE student at Lovely Professional University">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#07111f"/><stop offset="1" stop-color="#0b1728"/>
+    
+    <linearGradient id="bgGradDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712" />
+      <stop offset="50%" stop-color="#07111F" />
+      <stop offset="100%" stop-color="#0B1220" />
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#58d7ef"/><stop offset="0.52" stop-color="#8b7cff"/><stop offset="1" stop-color="#4fe0b1"/>
-    </linearGradient>
-    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1829" stop-opacity="0.94"/>
-      <stop offset="1" stop-color="#0e2034" stop-opacity="0.84"/>
-    </linearGradient>
-    <radialGradient id="glowA">
-      <stop offset="0" stop-color="#172b54" stop-opacity="0.8"/><stop offset="1" stop-color="#172b54" stop-opacity="0"/>
+
+    <radialGradient id="glowCyanDark" cx="22%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.18" />
+      <stop offset="60%" stop-color="#7C3AED" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#030712" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="glowB">
-      <stop offset="0" stop-color="#123c4a" stop-opacity="0.6"/><stop offset="1" stop-color="#123c4a" stop-opacity="0"/>
+
+    <radialGradient id="glowVioletDark" cx="78%" cy="72%" r="52%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.18" />
+      <stop offset="55%" stop-color="#10B981" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#030712" stop-opacity="0" />
     </radialGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#9aabc2" stroke-opacity="0.23" stroke-width="0.65"/>
+
+    <linearGradient id="borderShimmerDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.65" />
+      <stop offset="50%" stop-color="#7C3AED" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.65" />
+      <animateTransform attributeName="gradientTransform" type="translate" from="-0.4 0" to="0.4 0" dur="8s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <linearGradient id="asciiGradDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.95" />
+      <stop offset="55%" stop-color="#F8FAFC" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.88" />
+    </linearGradient>
+
+    <linearGradient id="scanlineDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0" />
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="gridDark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1" />
     </pattern>
-    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="150%">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="9" result="blur"/>
-      <feOffset dy="7" result="offset"/><feComponentTransfer><feFuncA type="linear" slope="0.35"/></feComponentTransfer>
-      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <clipPath id="frame"><rect x="10" y="10" width="1160" height="590" rx="24"/></clipPath>
-    <clipPath id="leftClip"><rect x="30" y="82" width="388" height="496" rx="20"/></clipPath>
+
+    <pattern id="noiseDark" width="64" height="64" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="12" r="0.6" fill="#F8FAFC" fill-opacity="0.06" />
+      <circle cx="29" cy="44" r="0.6" fill="#22D3EE" fill-opacity="0.06" />
+      <circle cx="51" cy="19" r="0.6" fill="#7C3AED" fill-opacity="0.06" />
+      <circle cx="42" cy="57" r="0.6" fill="#10B981" fill-opacity="0.05" />
+    </pattern>
+
+    <clipPath id="outerFrameClipDark">
+      <rect x="16" y="16" width="1148" height="578" rx="22" ry="22" />
+    </clipPath>
+
+    <clipPath id="portraitClipDark">
+      <rect x="52" y="120" width="388" height="276" rx="14" ry="14" />
+    </clipPath>
   </defs>
 
-  <g clip-path="url(#frame)">
-    <rect x="10" y="10" width="1160" height="590" rx="24" fill="url(#bg)"/>
-    <rect x="10" y="10" width="1160" height="590" rx="24" fill="url(#grid)" opacity="0.38"/>
-    <ellipse cx="170" cy="180" rx="360" ry="250" fill="url(#glowA)">
-      <animate attributeName="cx" values="170;230;170" dur="18s" repeatCount="indefinite"/>
-    </ellipse>
-    <ellipse cx="1030" cy="470" rx="330" ry="260" fill="url(#glowB)">
-      <animate attributeName="cy" values="470;420;470" dur="22s" repeatCount="indefinite"/>
-    </ellipse>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .ascii { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 7.4px; letter-spacing: 0.4px; }
+    .title-lg { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 28px; font-weight: 700; fill: #F8FAFC; }
+    .headline-md { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13.5px; font-weight: 600; fill: #22D3EE; }
+    .sec-hdr { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 1.6px; fill: #94A3B8; }
+    .lbl { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11.5px; font-weight: 600; fill: #22D3EE; }
+    .val { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; font-weight: 500; fill: #F8FAFC; }
+    .val-muted { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11.5px; fill: #CBD5E1; }
+    .pill-txt { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; font-weight: 600; fill: #F8FAFC; }
+    .nav-txt { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; fill: #94A3B8; }
+  </style>
 
-    <!-- Editor chrome -->
-    <rect x="28" y="22" width="1124" height="42" rx="12" fill="#0b1829" fill-opacity="0.84" stroke="#24364b" stroke-width="1"/>
-    <circle cx="49" cy="43" r="5" fill="#ff6b6b"/><circle cx="68" cy="43" r="5" fill="#f5c45e"/><circle cx="87" cy="43" r="5" fill="#48c78e"/>
-    <text x="111" y="47" fill="#9aabc2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="0.7">akssat@profile <tspan fill="#647891">~</tspan> / README.md</text>
-    <rect x="1007" y="32" width="127" height="21" rx="10.5" fill="#10253a" stroke="#24364b"/>
-    <circle cx="1021" cy="42.5" r="3.5" fill="#4fe0b1"><animate attributeName="opacity" values="1;.48;1" dur="2.8s" repeatCount="indefinite"/></circle>
-    <text x="1031" y="46" fill="#9aabc2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1">PROFILE ONLINE</text>
+  
+  <g clip-path="url(#outerFrameClipDark)">
+    <rect x="16" y="16" width="1148" height="578" rx="22" ry="22" fill="url(#bgGradDark)" />
+    <rect x="16" y="16" width="1148" height="578" fill="url(#gridDark)" />
+    <rect x="16" y="16" width="1148" height="578" fill="url(#noiseDark)" />
+    <rect x="16" y="16" width="1148" height="578" fill="url(#glowCyanDark)" />
+    <rect x="16" y="16" width="1148" height="578" fill="url(#glowVioletDark)" />
 
-    <!-- Left identity panel -->
-    <rect x="30" y="82" width="388" height="496" rx="20" fill="url(#glass)" stroke="#24364b" stroke-width="1.2" filter="url(#softShadow)"/>
-    <g clip-path="url(#leftClip)">
-      <path d="M30 225 H418" stroke="#24364b" stroke-opacity="0.6"/>
-      <path d="M30 472 H418" stroke="#24364b" stroke-opacity="0.6"/>
-      <circle cx="355" cy="150" r="115" fill="url(#glowA)" opacity="0.6"/>
-      <text x="56" y="116" fill="#58d7ef" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="2.2">VISUAL.MAP</text>
-      <text x="391" y="116" text-anchor="end" fill="#647891" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9">01 / IDENTITY</text>
-      <text x="54" y="209" fill="url(#accent)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="112" font-weight="700" letter-spacing="-12" filter="url(#glow)">AC</text>
-      <text x="57" y="246" fill="#9aabc2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="2.1">LEARN  /  BUILD  /  CREATE</text>
+    
+    <circle cx="140" cy="95" r="2" fill="#22D3EE" fill-opacity="0.45">
+      <animate attributeName="cy" values="95;83;95" dur="7s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="515" cy="148" r="2.2" fill="#7C3AED" fill-opacity="0.5">
+      <animate attributeName="cy" values="148;162;148" dur="8.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1095" cy="124" r="2" fill="#10B981" fill-opacity="0.45">
+      <animate attributeName="cy" values="124;110;124" dur="6.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="980" cy="542" r="2.2" fill="#22D3EE" fill-opacity="0.4">
+      <animate attributeName="cy" values="542;528;542" dur="9s" repeatCount="indefinite" />
+    </circle>
 
-      <!-- Minimal terminal glyph field; no portrait or invented imagery. -->
-      <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="3">
-        <text x="56" y="294" fill="#58d7ef" opacity="0.82">01  10  11  00  01  10</text>
-        <text x="56" y="318" fill="#9aabc2" opacity="0.72"><tspan fill="#8b7cff">[ ]</tspan>  PYTHON  ::  PRACTICE</text>
-        <text x="56" y="342" fill="#58d7ef" opacity="0.72">&lt;/&gt;  IDEAS => ITERATION</text>
-        <text x="56" y="366" fill="#9aabc2" opacity="0.72">101  010  110  001  011</text>
-      </g>
-      <path d="M56 392 H384" stroke="#24364b" stroke-dasharray="3 5"/>
-      <text x="56" y="423" fill="#647891" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.8">CURRENT MODE</text>
-      <text x="56" y="448" fill="#f3f7ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">Curious by default.</text>
-      <text x="56" y="467" fill="#9aabc2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Building skills one project at a time.</text>
-      <text x="56" y="510" fill="#647891" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.5">~/profile $</text>
-      <text x="132" y="510" fill="#4fe0b1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">keep_learning</text>
-      <rect x="252" y="500" width="7" height="13" rx="1" fill="#58d7ef"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
-      <path d="M30 550 H418" stroke="#24364b" stroke-opacity="0.5"/>
-      <text x="56" y="566" fill="#647891" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9">CSE STUDENT  ·  LPU</text>
-      <path d="M350 556 l7 0 m-3.5 -3.5 l3.5 3.5 -3.5 3.5" stroke="#58d7ef" stroke-width="1.2" fill="none"/>
+    
+    <rect x="32" y="32" width="1116" height="36" rx="10" ry="10" fill="#0F172A" fill-opacity="0.55" stroke="#334155" stroke-opacity="0.55" />
+    <circle cx="54" cy="50" r="5.5" fill="#EF4444" />
+    <circle cx="74" cy="50" r="5.5" fill="#F59E0B" />
+    <circle cx="94" cy="50" r="5.5" fill="#10B981" />
+    <text x="116" y="54" class="mono" font-size="12" fill="#E2E8F0">akssat@profile:~ [ONLINE]</text>
+    <text x="772" y="54" class="nav-txt">Profile   Focus   Experience   Education</text>
+
+    
+    <rect x="32" y="84" width="428" height="494" rx="16" ry="16" fill="#0F172A" fill-opacity="0.32" stroke="#334155" stroke-opacity="0.55" />
+    <rect x="32" y="84" width="428" height="2" rx="1" fill="url(#borderShimmerDark)" opacity="0.7" />
+
+    <text x="52" y="108" class="sec-hdr">VISUAL.MAP</text>
+    <text x="440" y="108" text-anchor="end" class="mono" font-size="10.5" fill="#10B981">ASCII // PORTRAIT</text>
+
+    
+    <g clip-path="url(#portraitClipDark)">
+      <rect x="52" y="120" width="388" height="276" rx="14" ry="14" fill="#07111F" fill-opacity="0.65" stroke="#1E293B" stroke-opacity="0.8" />
+
+      <text x="246" y="138" text-anchor="middle" class="ascii" fill="url(#asciiGradDark)">
+        <tspan x="246" dy="0">                     ...:::::::::::::::...                    </tspan>
+        <tspan x="246" dy="9.2">                 .::::::----=======-----:::::.                </tspan>
+        <tspan x="246" dy="9.2">             ...:::---===++=--:::-:----==---:::...            </tspan>
+        <tspan x="246" dy="9.2">           ..:::--===++**=-:::::-::...::+++==--:::..          </tspan>
+        <tspan x="246" dy="9.2">        ...::---==++*#%+--:::-:-----. .:=%*++===--::...       </tspan>
+        <tspan x="246" dy="9.2">       ..::--==++**#%*-:::::.  ...   :--:###**+===--::..      </tspan>
+        <tspan x="246" dy="9.2">     ...::--=++****#%=.  ..      ..:--:..###***++===--::..    </tspan>
+        <tspan x="246" dy="9.2">    ..::--==++******##+:...:---=+**=..  :%#******++==--::..   </tspan>
+        <tspan x="246" dy="9.2">   ..::--==++*******###%+=--=++*****+-..=@#***++++++==--::.  </tspan>
+        <tspan x="246" dy="9.2">   .::--==++*********#@%++=+**********-==*#***+++++++==--::.  </tspan>
+        <tspan x="246" dy="9.2">  .::--==++**+*******@*%*=====::++=*****+#***+++++++++==--:.. </tspan>
+        <tspan x="246" dy="9.2"> ..::--==+++++++*****##%%+==+*+-+*****=*##*++++=+++++++=--::.. </tspan>
+        <tspan x="246" dy="9.2"> ..:--==++++++++******#%%###*##%#%#++==.-@%*+++===+++++==--:.. </tspan>
+        <tspan x="246" dy="9.2"> .::--==++++++++*********#++=+=+--===-::#######*#**++++==--::. </tspan>
+        <tspan x="246" dy="9.2"> .::-==++++++++*****######%+--::::::.:+%###############*=--::. </tspan>
+        <tspan x="246" dy="9.2"> ..:---==========#%#####@*. --::::..=*%#######*###*###***-.    </tspan>
+        <tspan x="246" dy="9.2">    ....::::::..=@#**##*.     -=-:-#*###*####%###***##**+*:    </tspan>
+        <tspan x="246" dy="9.2">    ...:::::::-#@##**###:    .:---:*+######%%##****###**+=-    </tspan>
+        <tspan x="246" dy="9.2">  ..::---===-=%%%%***#**#:   .---===+*#####%###***####**+=-:   </tspan>
+        <tspan x="246" dy="9.2">     ............##*+=+**#.   +=+++=+*####*#*#***++*#**==--:.  </tspan>
+        <tspan x="246" dy="9.2">      ...........-%*+-+****   ++**+=#####*+*#*##++-%**++--:..  </tspan>
+        <tspan x="246" dy="9.2">       ...........##+-=+**@=+*+===--@###%+#+#**#++=*+==--:..   </tspan>
+        <tspan x="246" dy="9.2">        ..........-#+=-=**%*##+----:@#*#%+*#+*+%==+===-::..    </tspan>
+        <tspan x="246" dy="9.2">         ..........*++==+=%%#*-==-:.%#*##++#=*+-=+==--::.      </tspan>
+        <tspan x="246" dy="9.2">           ........:#++===**  :--:..#**##++*==+.:+=--:..       </tspan>
+        <tspan x="246" dy="9.2">             .......+***=-+# .--:::.*#*#####*++-:::::.         </tspan>
+        <tspan x="246" dy="9.2">                .....*+++--* :::--=::++=+*++==--::..           </tspan>
+        <tspan x="246" dy="9.2">                     -===::+----===+-=-:-.=--:....             </tspan>
+        <tspan x="246" dy="9.2">                      :::::::::::----.....:..                  </tspan>
+        <tspan x="246" dy="9.2">                       ..............                          </tspan>
+        <animate attributeName="opacity" values="0.72;0.98;0.82;0.96" dur="6s" repeatCount="indefinite" />
+      </text>
+
+      
+      <rect x="52" y="120" width="388" height="44" fill="url(#scanlineDark)">
+        <animate attributeName="y" values="110;360;110" dur="9s" repeatCount="indefinite" />
+      </rect>
     </g>
 
-    <!-- Right system panel -->
-    <rect x="438" y="82" width="712" height="496" rx="20" fill="url(#glass)" stroke="#24364b" stroke-width="1.2" filter="url(#softShadow)"/>
-    <text x="466" y="116" fill="#58d7ef" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="2.1">SYSTEM.INFO</text>
-    <text x="1120" y="116" text-anchor="end" fill="#647891" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9">PROFILE.JSON  ·  v1.0</text>
-    <text x="466" y="166" fill="#f3f7ff" font-family="Inter, ui-sans-serif, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.7">AKSSAT CHOUDHARY</text>
-    <text x="468" y="194" fill="url(#accent)" font-family="ui-sans-serif, Arial, sans-serif" font-size="16" font-weight="600">Computer Science Student  ·  Python Learner</text>
-    <text x="468" y="216" fill="#9aabc2" font-family="ui-sans-serif, Arial, sans-serif" font-size="12">Exploring technology through practical builds and creative work.</text>
-    <path d="M466 233 H1122" stroke="#24364b"/>
+    
+    <rect x="52" y="412" width="388" height="150" rx="14" ry="14" fill="#07111F" fill-opacity="0.5" stroke="#1E293B" stroke-opacity="0.8" />
+    <text x="246" y="438" text-anchor="middle" class="sec-hdr">[CYBERSECURITY // CSE]</text>
+    <text x="246" y="464" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#F8FAFC">Threat Intelligence &amp; Defense</text>
+    <text x="246" y="488" text-anchor="middle" class="val-muted">"Hello World" as the new "abc".</text>
+    <line x1="84" y1="506" x2="408" y2="506" stroke="#1E293B" stroke-width="1" />
+    <text x="246" y="532" text-anchor="middle" class="mono" font-size="12" fill="#22D3EE">
+      ~/profile $ verify --defend<tspan fill="#10B981"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite" />_</tspan>
+    </text>
 
-    <!-- Profile facts -->
-    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
-      <text x="468" y="260" fill="#647891" font-size="9" letter-spacing="1.2">EDUCATION</text>
-      <text x="468" y="280" fill="#f3f7ff" font-size="12">B.Tech CSE · Lovely Professional University</text>
-      <text x="812" y="260" fill="#647891" font-size="9" letter-spacing="1.2">LOCATION</text>
-      <text x="812" y="280" fill="#f3f7ff" font-size="12">Punjab, India</text>
-      <text x="468" y="311" fill="#647891" font-size="9" letter-spacing="1.2">TECH FOCUS</text>
-      <text x="468" y="331" fill="#f3f7ff" font-size="12">Python · C++ practice · Problem solving</text>
-      <text x="812" y="311" fill="#647891" font-size="9" letter-spacing="1.2">CREATIVE</text>
-      <text x="812" y="331" fill="#f3f7ff" font-size="12">Writing · Design · Media</text>
-    </g>
+    
+    <rect x="476" y="84" width="672" height="494" rx="16" ry="16" fill="#0F172A" fill-opacity="0.35" stroke="#334155" stroke-opacity="0.55" />
+    <rect x="476" y="84" width="672" height="2" rx="1" fill="url(#borderShimmerDark)" opacity="0.7" />
 
-    <path d="M466 350 H1122" stroke="#24364b"/>
-    <text x="468" y="375" fill="#58d7ef" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.8">SELECTED BUILDS</text>
+    <text x="498" y="110" class="sec-hdr">SYSTEM.INFO</text>
+    <text x="1126" y="110" text-anchor="end" class="mono" font-size="11.5" fill="#94A3B8">akssat@profile:~$ ./profile.sh</text>
 
-    <!-- Project cards -->
-    <rect x="466" y="390" width="312" height="74" rx="11" fill="#10253a" stroke="#24364b"/>
-    <text x="482" y="414" fill="#f3f7ff" font-family="ui-sans-serif, Arial, sans-serif" font-size="14" font-weight="700">Clarifio</text>
-    <rect x="699" y="400" width="62" height="17" rx="8" fill="#8b7cff" fill-opacity="0.16" stroke="#8b7cff" stroke-opacity="0.45"/>
-    <text x="730" y="412" text-anchor="middle" fill="#8b7cff" font-family="ui-monospace, monospace" font-size="8" letter-spacing="0.7">CONCEPT</text>
-    <text x="482" y="439" fill="#9aabc2" font-family="ui-sans-serif, Arial, sans-serif" font-size="11">An AI-assisted study workspace concept.</text>
+    
+    <text x="498" y="148" class="title-lg">Akssat Choudhary</text>
+    <text x="498" y="170" class="mono" font-size="11.5" fill="#94A3B8">He/Him</text>
+    <text x="498" y="194" class="headline-md">Cybersecurity Specialist • Threat Intelligence, Risk Mitigation &amp; Network Defense</text>
 
-    <rect x="794" y="390" width="328" height="74" rx="11" fill="#10253a" stroke="#24364b"/>
-    <text x="810" y="414" fill="#f3f7ff" font-family="ui-sans-serif, Arial, sans-serif" font-size="14" font-weight="700">ParkPoint</text>
-    <rect x="1025" y="400" width="81" height="17" rx="8" fill="#4fe0b1" fill-opacity="0.12" stroke="#4fe0b1" stroke-opacity="0.5"/>
-    <text x="1065.5" y="412" text-anchor="middle" fill="#4fe0b1" font-family="ui-monospace, monospace" font-size="8" letter-spacing="0.5">DESIGN PROJECT</text>
-    <text x="810" y="439" fill="#9aabc2" font-family="ui-sans-serif, Arial, sans-serif" font-size="11">A student-focused parking discovery concept.</text>
+    <line x1="498" y1="210" x2="1126" y2="210" stroke="#1E293B" stroke-width="1" />
 
-    <!-- Links and skills -->
-    <text x="468" y="493" fill="#647891" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.3">TOOLKIT / CURRENTLY PRACTISING</text>
-    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9">
-      <rect x="468" y="505" width="76" height="23" rx="11" fill="#10253a" stroke="#24364b"/><text x="506" y="520" text-anchor="middle" fill="#f3f7ff">PYTHON</text>
-      <rect x="552" y="505" width="55" height="23" rx="11" fill="#10253a" stroke="#24364b"/><text x="579.5" y="520" text-anchor="middle" fill="#f3f7ff">C++</text>
-      <rect x="615" y="505" width="91" height="23" rx="11" fill="#10253a" stroke="#24364b"/><text x="660.5" y="520" text-anchor="middle" fill="#f3f7ff">GITHUB</text>
-      <rect x="714" y="505" width="105" height="23" rx="11" fill="#10253a" stroke="#24364b"/><text x="766.5" y="520" text-anchor="middle" fill="#f3f7ff">SCRIPTWRITING</text>
-      <rect x="827" y="505" width="112" height="23" rx="11" fill="#10253a" stroke="#24364b"/><text x="883" y="520" text-anchor="middle" fill="#f3f7ff">GRAPHIC DESIGN</text>
-    </g>
-    <path d="M466 544 H1122" stroke="#24364b"/>
-    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="0.7">
-      <a xlink:href="https://github.com/akssatchoudhary2007" target="_blank"><text x="468" y="563" fill="#58d7ef">GITHUB ></text></a>
-      <a xlink:href="https://akssat29.wixsite.com/my-site" target="_blank"><text x="572" y="563" fill="#58d7ef">PORTFOLIO ></text></a>
-      <a xlink:href="https://www.linkedin.com/in/akssatchoudhary" target="_blank"><text x="704" y="563" fill="#58d7ef">LINKEDIN ></text></a>
-      <a xlink:href="https://www.instagram.com/theakssatchoudhary" target="_blank"><text x="826" y="563" fill="#58d7ef">INSTAGRAM ></text></a>
-    </g>
-    <text x="1120" y="563" text-anchor="end" fill="#647891" font-family="ui-monospace, monospace" font-size="8">LEARN. BUILD. REPEAT.</text>
+    
+    <text x="626" y="236" text-anchor="end" class="lbl">&gt; LOCATION</text>
+    <text x="646" y="236" text-anchor="start" class="val">Dhanbad, Jharkhand, India</text>
 
-    <!-- Subtle scanline -->
-    <rect x="30" y="80" width="1120" height="2" fill="url(#accent)" opacity="0.20">
-      <animate attributeName="y" values="82;575;82" dur="16s" repeatCount="indefinite"/>
-    </rect>
-    <rect x="10" y="10" width="1160" height="590" rx="24" fill="none" stroke="url(#accent)" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="626" y="262" text-anchor="end" class="lbl">&gt; EDUCATION</text>
+    <text x="646" y="262" text-anchor="start" class="val">B.Tech CSE, Lovely Professional University (2025–2029)</text>
+
+    <text x="626" y="288" text-anchor="end" class="lbl">&gt; CURRENT</text>
+    <text x="646" y="288" text-anchor="start" class="val">Growth Specialist @ AWS Student Builder Group at LPU</text>
+
+    <text x="626" y="314" text-anchor="end" class="lbl">&gt; FOCUS</text>
+    <text x="646" y="314" text-anchor="start" class="val">Threat Intelligence · Risk Mitigation · Network Defense · Systems</text>
+
+    
+    <text x="626" y="346" text-anchor="end" class="lbl">&gt; STACK / SKILLS</text>
+
+    <rect x="646" y="330" width="144" height="24" rx="7" fill="#07111F" fill-opacity="0.85" stroke="#22D3EE" stroke-opacity="0.5" />
+    <circle cx="658" cy="342" r="3" fill="#22D3EE" />
+    <text x="668" y="346" class="pill-txt">Threat Intelligence</text>
+
+    <rect x="798" y="330" width="124" height="24" rx="7" fill="#07111F" fill-opacity="0.85" stroke="#7C3AED" stroke-opacity="0.55" />
+    <circle cx="810" cy="342" r="3" fill="#7C3AED" />
+    <text x="820" y="346" class="pill-txt">Risk Mitigation</text>
+
+    <rect x="930" y="330" width="126" height="24" rx="7" fill="#07111F" fill-opacity="0.85" stroke="#10B981" stroke-opacity="0.55" />
+    <circle cx="942" cy="342" r="3" fill="#10B981" />
+    <text x="952" y="346" class="pill-txt">Network Defense</text>
+
+    <rect x="646" y="362" width="84" height="24" rx="7" fill="#07111F" fill-opacity="0.85" stroke="#22D3EE" stroke-opacity="0.45" />
+    <circle cx="658" cy="374" r="3" fill="#22D3EE" />
+    <text x="668" y="378" class="pill-txt">Python</text>
+
+    <rect x="738" y="362" width="82" height="24" rx="7" fill="#07111F" fill-opacity="0.85" stroke="#7C3AED" stroke-opacity="0.45" />
+    <circle cx="750" cy="374" r="3" fill="#7C3AED" />
+    <text x="760" y="378" class="pill-txt">DBMS</text>
+
+    <rect x="828" y="362" width="128" height="24" rx="7" fill="#07111F" fill-opacity="0.85" stroke="#10B981" stroke-opacity="0.45" />
+    <circle cx="840" cy="374" r="3" fill="#10B981" />
+    <text x="850" y="378" class="pill-txt">Graphic Design</text>
+
+    <rect x="964" y="362" width="126" height="24" rx="7" fill="#07111F" fill-opacity="0.85" stroke="#22D3EE" stroke-opacity="0.45" />
+    <circle cx="976" cy="374" r="3" fill="#22D3EE" />
+    <text x="986" y="378" class="pill-txt">Growth &amp; Media</text>
+
+    <line x1="498" y1="404" x2="1126" y2="404" stroke="#1E293B" stroke-width="1" />
+
+    
+    <text x="498" y="428" class="sec-hdr">EXPERIENCE &amp; COMMUNITY</text>
+
+    <rect x="498" y="440" width="628" height="36" rx="9" fill="#07111F" fill-opacity="0.55" stroke="#1E293B" />
+    <text x="514" y="462" class="mono" font-size="11.5" font-weight="700" fill="#22D3EE">AWS Student Builder Group @ LPU</text>
+    <text x="772" y="462" class="val-muted">Growth Specialist · Campaigns &amp; workshops</text>
+    <text x="1112" y="462" text-anchor="end" class="mono" font-size="11" fill="#94A3B8">Oct–Dec 2026</text>
+
+    <rect x="498" y="484" width="628" height="36" rx="9" fill="#07111F" fill-opacity="0.55" stroke="#1E293B" />
+    <text x="514" y="506" class="mono" font-size="11.5" font-weight="700" fill="#7C3AED">ASTITWAM</text>
+    <text x="614" y="506" class="val-muted">Graphic Designer · Social media, posters &amp; visual content</text>
+    <text x="1112" y="506" text-anchor="end" class="mono" font-size="11" fill="#94A3B8">Mar–Jul 2026</text>
+
+    <rect x="498" y="528" width="628" height="36" rx="9" fill="#07111F" fill-opacity="0.55" stroke="#1E293B" />
+    <text x="514" y="550" class="mono" font-size="11.5" font-weight="700" fill="#10B981">Department of Youth Capital (DYC)</text>
+    <text x="772" y="550" class="val-muted">Media Assistant · Photo, video &amp; social content</text>
+    <text x="1112" y="550" text-anchor="end" class="mono" font-size="11" fill="#94A3B8">Oct 2025–Jan 2026</text>
+
+    
+    <rect x="16" y="16" width="1148" height="578" rx="22" ry="22" fill="none" stroke="url(#borderShimmerDark)" stroke-width="1.5" />
   </g>
 </svg>
