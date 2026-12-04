@@ -29,7 +29,7 @@ I enjoy turning ideas into clear experiences—whether that means working throug
 
 ## Selected projects
 
-### [Alok Sir — Physical Education Website](https://akssatchoudhary2007.github.io/Alok-Sir-Physical-Education.github.io/)
+### [Physical Education Website](https://akssatchoudhary.github.io/Physical-Education/)
 A published website project created for a physical education resource. The source repository is available [here](https://github.com/akssatchoudhary2007/Alok-Sir-Physical-Education.github.io).
 
 ### Clarifio — Intelligent Study Workspace
