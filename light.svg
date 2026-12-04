@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+  width="1180" height="610" viewBox="0 0 1180 610" role="img"
+  aria-labelledby="title desc">
+  <title id="title">Akssat Choudhary — Computer Science Student</title>
+  <desc id="desc">A premium terminal-inspired profile banner for Akssat Choudhary, a Computer Science student at Lovely Professional University, focused on Python learning, practical projects, and creative work.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f8fc"/><stop offset="1" stop-color="#eaf2fb"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#087fba"/><stop offset="0.52" stop-color="#6454d8"/><stop offset="1" stop-color="#078b71"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="1" stop-color="#f5f9fe" stop-opacity="0.84"/>
+    </linearGradient>
+    <radialGradient id="glowA">
+      <stop offset="0" stop-color="#d7e7fb" stop-opacity="0.8"/><stop offset="1" stop-color="#d7e7fb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB">
+      <stop offset="0" stop-color="#d9f2f1" stop-opacity="0.6"/><stop offset="1" stop-color="#d9f2f1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#53677f" stroke-opacity="0.34" stroke-width="0.65"/>
+    </pattern>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="9" result="blur"/>
+      <feOffset dy="7" result="offset"/><feComponentTransfer><feFuncA type="linear" slope="0.13"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect x="10" y="10" width="1160" height="590" rx="24"/></clipPath>
+    <clipPath id="leftClip"><rect x="30" y="82" width="388" height="496" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect x="10" y="10" width="1160" height="590" rx="24" fill="url(#bg)"/>
+    <rect x="10" y="10" width="1160" height="590" rx="24" fill="url(#grid)" opacity="0.38"/>
+    <ellipse cx="170" cy="180" rx="360" ry="250" fill="url(#glowA)">
+      <animate attributeName="cx" values="170;230;170" dur="18s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="1030" cy="470" rx="330" ry="260" fill="url(#glowB)">
+      <animate attributeName="cy" values="470;420;470" dur="22s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- Editor chrome -->
+    <rect x="28" y="22" width="1124" height="42" rx="12" fill="#ffffff" fill-opacity="0.84" stroke="#d5e1ed" stroke-width="1"/>
+    <circle cx="49" cy="43" r="5" fill="#ff6b6b"/><circle cx="68" cy="43" r="5" fill="#f5c45e"/><circle cx="87" cy="43" r="5" fill="#48c78e"/>
+    <text x="111" y="47" fill="#53677f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="0.7">akssat@profile <tspan fill="#7b8da3">~</tspan> / README.md</text>
+    <rect x="1007" y="32" width="127" height="21" rx="10.5" fill="#edf4fb" stroke="#d5e1ed"/>
+    <circle cx="1021" cy="42.5" r="3.5" fill="#078b71"><animate attributeName="opacity" values="1;.48;1" dur="2.8s" repeatCount="indefinite"/></circle>
+    <text x="1031" y="46" fill="#53677f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1">PROFILE ONLINE</text>
+
+    <!-- Left identity panel -->
+    <rect x="30" y="82" width="388" height="496" rx="20" fill="url(#glass)" stroke="#d5e1ed" stroke-width="1.2" filter="url(#softShadow)"/>
+    <g clip-path="url(#leftClip)">
+      <path d="M30 225 H418" stroke="#d5e1ed" stroke-opacity="0.6"/>
+      <path d="M30 472 H418" stroke="#d5e1ed" stroke-opacity="0.6"/>
+      <circle cx="355" cy="150" r="115" fill="url(#glowA)" opacity="0.6"/>
+      <text x="56" y="116" fill="#087fba" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="2.2">VISUAL.MAP</text>
+      <text x="391" y="116" text-anchor="end" fill="#7b8da3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9">01 / IDENTITY</text>
+      <text x="54" y="209" fill="url(#accent)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="112" font-weight="700" letter-spacing="-12" filter="url(#glow)">AC</text>
+      <text x="57" y="246" fill="#53677f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="2.1">LEARN  /  BUILD  /  CREATE</text>
+
+      <!-- Minimal terminal glyph field; no portrait or invented imagery. -->
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="3">
+        <text x="56" y="294" fill="#087fba" opacity="0.82">01  10  11  00  01  10</text>
+        <text x="56" y="318" fill="#53677f" opacity="0.72"><tspan fill="#6454d8">[ ]</tspan>  PYTHON  ::  PRACTICE</text>
+        <text x="56" y="342" fill="#087fba" opacity="0.72">&lt;/&gt;  IDEAS => ITERATION</text>
+        <text x="56" y="366" fill="#53677f" opacity="0.72">101  010  110  001  011</text>
+      </g>
+      <path d="M56 392 H384" stroke="#d5e1ed" stroke-dasharray="3 5"/>
+      <text x="56" y="423" fill="#7b8da3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.8">CURRENT MODE</text>
+      <text x="56" y="448" fill="#14243a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">Curious by default.</text>
+      <text x="56" y="467" fill="#53677f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Building skills one project at a time.</text>
+      <text x="56" y="510" fill="#7b8da3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.5">~/profile $</text>
+      <text x="132" y="510" fill="#078b71" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">keep_learning</text>
+      <rect x="252" y="500" width="7" height="13" rx="1" fill="#087fba"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
+      <path d="M30 550 H418" stroke="#d5e1ed" stroke-opacity="0.5"/>
+      <text x="56" y="566" fill="#7b8da3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9">CSE STUDENT  ·  LPU</text>
+      <path d="M350 556 l7 0 m-3.5 -3.5 l3.5 3.5 -3.5 3.5" stroke="#087fba" stroke-width="1.2" fill="none"/>
+    </g>
+
+    <!-- Right system panel -->
+    <rect x="438" y="82" width="712" height="496" rx="20" fill="url(#glass)" stroke="#d5e1ed" stroke-width="1.2" filter="url(#softShadow)"/>
+    <text x="466" y="116" fill="#087fba" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="2.1">SYSTEM.INFO</text>
+    <text x="1120" y="116" text-anchor="end" fill="#7b8da3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9">PROFILE.JSON  ·  v1.0</text>
+    <text x="466" y="166" fill="#14243a" font-family="Inter, ui-sans-serif, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.7">AKSSAT CHOUDHARY</text>
+    <text x="468" y="194" fill="url(#accent)" font-family="ui-sans-serif, Arial, sans-serif" font-size="16" font-weight="600">Computer Science Student  ·  Python Learner</text>
+    <text x="468" y="216" fill="#53677f" font-family="ui-sans-serif, Arial, sans-serif" font-size="12">Exploring technology through practical builds and creative work.</text>
+    <path d="M466 233 H1122" stroke="#d5e1ed"/>
+
+    <!-- Profile facts -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+      <text x="468" y="260" fill="#7b8da3" font-size="9" letter-spacing="1.2">EDUCATION</text>
+      <text x="468" y="280" fill="#14243a" font-size="12">B.Tech CSE · Lovely Professional University</text>
+      <text x="812" y="260" fill="#7b8da3" font-size="9" letter-spacing="1.2">LOCATION</text>
+      <text x="812" y="280" fill="#14243a" font-size="12">Punjab, India</text>
+      <text x="468" y="311" fill="#7b8da3" font-size="9" letter-spacing="1.2">TECH FOCUS</text>
+      <text x="468" y="331" fill="#14243a" font-size="12">Python · C++ practice · Problem solving</text>
+      <text x="812" y="311" fill="#7b8da3" font-size="9" letter-spacing="1.2">CREATIVE</text>
+      <text x="812" y="331" fill="#14243a" font-size="12">Writing · Design · Media</text>
+    </g>
+
+    <path d="M466 350 H1122" stroke="#d5e1ed"/>
+    <text x="468" y="375" fill="#087fba" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.8">SELECTED BUILDS</text>
+
+    <!-- Project cards -->
+    <rect x="466" y="390" width="312" height="74" rx="11" fill="#edf4fb" stroke="#d5e1ed"/>
+    <text x="482" y="414" fill="#14243a" font-family="ui-sans-serif, Arial, sans-serif" font-size="14" font-weight="700">Clarifio</text>
+    <rect x="699" y="400" width="62" height="17" rx="8" fill="#6454d8" fill-opacity="0.16" stroke="#6454d8" stroke-opacity="0.45"/>
+    <text x="730" y="412" text-anchor="middle" fill="#6454d8" font-family="ui-monospace, monospace" font-size="8" letter-spacing="0.7">CONCEPT</text>
+    <text x="482" y="439" fill="#53677f" font-family="ui-sans-serif, Arial, sans-serif" font-size="11">An AI-assisted study workspace concept.</text>
+
+    <rect x="794" y="390" width="328" height="74" rx="11" fill="#edf4fb" stroke="#d5e1ed"/>
+    <text x="810" y="414" fill="#14243a" font-family="ui-sans-serif, Arial, sans-serif" font-size="14" font-weight="700">ParkPoint</text>
+    <rect x="1025" y="400" width="81" height="17" rx="8" fill="#078b71" fill-opacity="0.12" stroke="#078b71" stroke-opacity="0.5"/>
+    <text x="1065.5" y="412" text-anchor="middle" fill="#078b71" font-family="ui-monospace, monospace" font-size="8" letter-spacing="0.5">DESIGN PROJECT</text>
+    <text x="810" y="439" fill="#53677f" font-family="ui-sans-serif, Arial, sans-serif" font-size="11">A student-focused parking discovery concept.</text>
+
+    <!-- Links and skills -->
+    <text x="468" y="493" fill="#7b8da3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.3">TOOLKIT / CURRENTLY PRACTISING</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9">
+      <rect x="468" y="505" width="76" height="23" rx="11" fill="#edf4fb" stroke="#d5e1ed"/><text x="506" y="520" text-anchor="middle" fill="#14243a">PYTHON</text>
+      <rect x="552" y="505" width="55" height="23" rx="11" fill="#edf4fb" stroke="#d5e1ed"/><text x="579.5" y="520" text-anchor="middle" fill="#14243a">C++</text>
+      <rect x="615" y="505" width="91" height="23" rx="11" fill="#edf4fb" stroke="#d5e1ed"/><text x="660.5" y="520" text-anchor="middle" fill="#14243a">GITHUB</text>
+      <rect x="714" y="505" width="105" height="23" rx="11" fill="#edf4fb" stroke="#d5e1ed"/><text x="766.5" y="520" text-anchor="middle" fill="#14243a">SCRIPTWRITING</text>
+      <rect x="827" y="505" width="112" height="23" rx="11" fill="#edf4fb" stroke="#d5e1ed"/><text x="883" y="520" text-anchor="middle" fill="#14243a">GRAPHIC DESIGN</text>
+    </g>
+    <path d="M466 544 H1122" stroke="#d5e1ed"/>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="0.7">
+      <a xlink:href="https://github.com/akssatchoudhary2007" target="_blank"><text x="468" y="563" fill="#087fba">GITHUB ></text></a>
+      <a xlink:href="https://akssat29.wixsite.com/my-site" target="_blank"><text x="572" y="563" fill="#087fba">PORTFOLIO ></text></a>
+      <a xlink:href="https://www.linkedin.com/in/akssatchoudhary" target="_blank"><text x="704" y="563" fill="#087fba">LINKEDIN ></text></a>
+      <a xlink:href="https://www.instagram.com/theakssatchoudhary" target="_blank"><text x="826" y="563" fill="#087fba">INSTAGRAM ></text></a>
+    </g>
+    <text x="1120" y="563" text-anchor="end" fill="#7b8da3" font-family="ui-monospace, monospace" font-size="8">LEARN. BUILD. REPEAT.</text>
+
+    <!-- Subtle scanline -->
+    <rect x="30" y="80" width="1120" height="2" fill="url(#accent)" opacity="0.10">
+      <animate attributeName="y" values="82;575;82" dur="16s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="10" y="10" width="1160" height="590" rx="24" fill="none" stroke="url(#accent)" stroke-opacity="0.45" stroke-width="1.1"/>
+  </g>
+</svg>
